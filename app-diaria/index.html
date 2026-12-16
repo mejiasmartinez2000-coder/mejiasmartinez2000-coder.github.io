@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi mochila · Lista de material</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Mi mochila<span aria-hidden="true">.</span></h1>
+      <p>Apunta el material de clase y marca cada artículo al meterlo en la mochila.</p>
+    </header>
+    <noscript>Activa JavaScript para gestionar tu lista.</noscript>
+    <div class="columns">
+      <section class="panel">
+        <h2 id="form-title">Añadir material</h2>
+        <form id="form">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" maxlength="100" placeholder="Ej. Cuaderno de dibujo" aria-describedby="error">
+          <p id="error" role="alert"></p>
+          <label for="categoria">Categoría</label>
+          <select id="categoria"><option>Clase</option><option>Deporte</option><option>Personal</option></select>
+          <button id="guardar">Añadir a mi lista</button>
+          <button type="button" class="quiet" id="cancelar" hidden>Cancelar edición</button>
+        </form>
+        <p class="note">La lista se guarda en este navegador.</p>
+      </section>
+      <section class="panel list">
+        <h2>Material de la mochila</h2>
+        <p id="cuenta"></p>
+        <progress id="progreso" aria-label="Material preparado" max="1" value="0"></progress>
+        <p id="vacio">Tu mochila está vacía. Escribe el nombre del primer artículo y pulsa «Añadir a mi lista».</p>
+        <ul id="lista"></ul>
+        <p id="aviso" role="status"></p>
+      </section>
+    </div>
+    <template id="fila">
+      <li><label class="item"><input type="checkbox"><span><strong></strong><small></small></span></label>
+        <div class="actions"><button type="button" class="quiet edit">Editar</button><button type="button" class="quiet remove">Borrar</button></div></li>
+    </template>
+  </main>
+</body>
+</html>

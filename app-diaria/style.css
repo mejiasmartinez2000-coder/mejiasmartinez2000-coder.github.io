@@ -1,0 +1,26 @@
+:root{color-scheme:light;font:16px/1.5 "Source Sans 3",system-ui,sans-serif;color:#21382e;background:#f6f5ee}
+*{box-sizing:border-box}
+body{margin:0;border-top:8px solid #264e3e}
+main{width:min(100%,1040px);margin:auto;padding:clamp(20px,5vw,70px) clamp(16px,4vw,48px)}
+header{padding-bottom:30px;border-bottom:1px solid #bec6b6;margin-bottom:28px}
+h1,h2,p{margin:0}h1{font:normal clamp(3rem,8vw,6rem)/1.1 Georgia,serif;letter-spacing:-.06em}
+h1 span{color:#ab5830}header p{max-width:54ch;margin-top:12px}
+h2{font:normal 1.65rem/1.2 Georgia,serif;margin-bottom:18px}
+.columns{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:22px;align-items:start}
+.panel{padding:clamp(18px,3vw,30px);border:1px solid #c8cbbb;border-radius:12px;background:#fffef8}
+form{display:grid;gap:7px}label{font-weight:650}input,select,button{font:inherit}
+input:not([type=checkbox]),select{width:100%;padding:10px;border:1px solid #788c7a;border-radius:6px;color:inherit;background:white}
+button{min-height:44px;background:#27573f;color:white;border:1px solid transparent;border-radius:6px;padding:8px 14px;cursor:pointer}
+button:hover{filter:brightness(.91)}#guardar{margin-top:12px}
+.quiet{color:#28523d;background:#edf2e8}.remove{color:#913c27;background:#f7ede5}
+:focus-visible{outline:3px solid #9a5c14;outline-offset:3px}
+#vacio,.note,#cuenta,small{color:#536658}.note{font-size:.875rem;margin-top:18px}
+#aviso:not(:empty){margin-top:12px}#error{color:#9a311c}#error:empty{display:none}
+progress{width:100%;height:8px;display:block;margin:10px 0 20px;accent-color:#32714a}
+ul{list-style:none;padding:0;margin:0}li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid #d5dacd}
+.item{display:flex;align-items:center;gap:12px;min-width:0;cursor:pointer;min-height:44px}
+.item input{width:20px;height:20px;accent-color:#27573f;flex:none}.item span{min-width:0;overflow-wrap:anywhere}
+.item strong,.item small{display:block}.item small{font-weight:400}.item input:checked+span strong{text-decoration:line-through;color:#5a675c}
+.actions{display:flex;gap:6px}.quiet{padding-inline:10px} [hidden]{display:none!important}
+@media(max-width:720px){.columns{grid-template-columns:1fr}}
+@media(max-width:440px){li{align-items:flex-start;flex-direction:column}.actions{align-self:flex-end}}
